@@ -21,3 +21,7 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+# Analyseur de Spectre
+
+Lien direct vers le projet dans Google AI Studio :
+https://ai.studio/apps/74f1579f-b6a6-4fd7-a484-178349423519
